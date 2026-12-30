@@ -1,4 +1,5 @@
 
+
 import { useEffect, useState } from 'react'
 
 import {
@@ -17,6 +18,9 @@ import './final.css'
 /* =====================================================
    CONFIGURACIÓN GENERAL
 ===================================================== */
+
+// BASE obtiene automáticamente la dirección configurada en Vite.
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
 
 const FOTOS = [1, 2, 3, 4, 5, 6]
 const VIDEOS = [1, 2, 3, 4, 5, 6]
@@ -188,7 +192,7 @@ const QUIENES = {
 ===================================================== */
 
 const carpetaDe = empresa =>
-  `/empresas/${String(empresa.carpeta).trim()}`
+  `${BASE}/empresas/${String(empresa.carpeta).trim()}`
 
 const logoDe = empresa =>
   `${carpetaDe(empresa)}/logo.png`
@@ -235,7 +239,7 @@ function App() {
   const t = TEXTOS[idioma]
 
   useEffect(() => {
-    fetch('/datos/empresas.json')
+    fetch(`${BASE}/datos/empresas.json`)
       .then(res => {
         if (!res.ok) {
           throw new Error('No se pudieron cargar los datos')
@@ -264,7 +268,7 @@ function App() {
   }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={BASE}>
       <Accesibilidad idioma={idioma} />
 
       <Routes>
@@ -482,7 +486,7 @@ function Logo() {
       aria-label="Regresar al inicio de Grupo MAC"
     >
       <img
-        src="/img/logo.png"
+        src={`${BASE}/img/logo.png`}
         alt="Grupo MAC, Grupo Automotriz"
         className="logo-img"
       />
@@ -686,7 +690,7 @@ function Inicio({ grupo, idioma, cambiarIdioma }) {
       <section
         className="hero"
         id="inicio"
-        style={fondo('/img/portada.jpg')}
+        style={fondo(`${BASE}/img/portada.jpg`)}
       >
         <div className="hero-contenido">
           <span className="etiqueta">{t.etiqueta}</span>
@@ -731,7 +735,7 @@ function Inicio({ grupo, idioma, cambiarIdioma }) {
           <h2>{t.videosTitulo}</h2>
         </div>
 
-        <Videos carpeta="/img/videos" />
+        <Videos carpeta={`${BASE}/img/videos`} />
       </section>
 
       <section className="empresas" id="empresas">
