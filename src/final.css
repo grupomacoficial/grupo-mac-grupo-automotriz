@@ -1,0 +1,1907 @@
+
+/* =========================================================
+   GRUPO MAC — DISEÑO FINAL
+   IHC · ACCESIBILIDAD · RESPONSIVE · IDENTIDAD VISUAL
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1. CONFIGURACIÓN GENERAL
+--------------------------------------------------------- */
+
+:root {
+  --texto-escalado: 100%;
+
+  --negro: #080808;
+  --blanco: #ffffff;
+  --gris: #b8bec5;
+  --gris-oscuro: #252a30;
+
+  --radio: 14px;
+  --transicion: .25s ease;
+
+  --fondo-general: #080808;
+  --texto-general: #ffffff;
+  --acento-general: #ff8500;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--texto-escalado, 100%);
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: var(--fondo-general);
+  color: var(--texto-general);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+button,
+a,
+select,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #ffcc00;
+  outline-offset: 4px;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #ff8500;
+  color: #000000;
+}
+
+/* ---------------------------------------------------------
+   2. TARJETAS Y CONTENIDO GENERAL
+--------------------------------------------------------- */
+
+.card-frase {
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: -12px 0 20px;
+}
+
+.fotos-ofertas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto 0;
+  align-items: start;
+}
+
+.oferta-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 12px;
+}
+
+.foto-caja,
+.video-caja {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radio);
+  text-align: center;
+}
+
+.foto-caja span,
+.video-caja span {
+  display: block;
+  padding: 40px 10px;
+  color: #888888;
+  font-size: 12px;
+}
+
+.foto-caja img,
+.video-caja video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.foto-caja img {
+  object-fit: contain;
+}
+
+.foto-caja:has(img:not([style*="none"])) span,
+.video-caja:has(video:not([style*="none"])) span {
+  display: none;
+}
+
+.visitanos {
+  margin: 35px auto 0;
+  max-width: 850px;
+  text-align: center;
+  padding: 20px;
+}
+
+.visitanos p {
+  margin: 10px 0;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* ---------------------------------------------------------
+   3. VIDEOS
+--------------------------------------------------------- */
+
+.videos {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 18px;
+  margin-top: 30px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 12px 4px 22px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #888888 #222222;
+  -webkit-overflow-scrolling: touch;
+}
+
+.videos .video-caja {
+  flex: 0 0 260px;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.videos .video-caja video {
+  width: 100%;
+  max-height: 390px;
+  background: #000000;
+  object-fit: contain;
+}
+
+/* ---------------------------------------------------------
+   4. TEMAS BASE
+--------------------------------------------------------- */
+
+.tienda {
+  --fondo: #101010;
+  --texto: #ffffff;
+  --acento: #c6a45e;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #c6a45e;
+  --velo: #080808;
+  --sobre-velo: #c6a45e;
+  --boton-texto: #080808;
+
+  --metal: linear-gradient(
+    135deg,
+    #6e5522,
+    #f7e3a1 30%,
+    #a8842f 55%,
+    #fff3c4 75%,
+    #7a5c1e
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #fff3c4,
+    #d9b45a 50%,
+    #8c6a22
+  );
+
+  --titulo-alt: var(--titulo);
+
+  --fondo-grad: linear-gradient(
+    145deg,
+    #222222,
+    #080808
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #050505,
+    #262626 50%,
+    #050505
+  );
+
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+/* ---------------------------------------------------------
+   5. RODA TIRES
+   NEGRO · NARANJA · AMARILLO · ROJO
+--------------------------------------------------------- */
+
+.tema-rodatires {
+  --fondo: #101010;
+  --texto: #ffffff;
+  --acento: #ff8a00;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #ffdc00;
+  --velo: #050505;
+  --sobre-velo: #ffd500;
+  --boton-texto: #000000;
+
+  --metal: linear-gradient(
+    135deg,
+    #ffe600,
+    #ff8a00 28%,
+    #ffffff 50%,
+    #e3101c 74%,
+    #000000
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #ffe600,
+    #ff8a00 50%,
+    #e3101c
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffb347,
+    #e3101c
+  );
+
+  --fondo-grad: linear-gradient(
+    145deg,
+    #242424,
+    #090909
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #160707,
+    #3a0c0c,
+    #080808
+  );
+}
+
+/* ---------------------------------------------------------
+   6. MULTILLANTAS
+   ROJO · BLANCO · NEGRO
+--------------------------------------------------------- */
+
+.tema-multillantas {
+  --fondo: #ffffff;
+  --texto: #171717;
+  --acento: #d0101a;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #ffffff;
+  --velo: #080808;
+  --sobre-velo: #ff454d;
+  --boton-texto: #000000;
+
+  --metal: linear-gradient(
+    135deg,
+    #000000,
+    #e3101c 28%,
+    #ffffff 50%,
+    #e3101c 72%,
+    #000000
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #ff3b43,
+    #d0101a 50%,
+    #70040a
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffffff,
+    #ffd2d4
+  );
+
+  --fondo-grad: linear-gradient(
+    160deg,
+    #ffffff,
+    #e9e9e9 60%,
+    #ffffff
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #5c0006,
+    #d0101a 50%,
+    #5c0006
+  );
+}
+
+/* ---------------------------------------------------------
+   7. LLANTAS Y REFACCIONES
+   AZUL · ROJO · BLANCO
+--------------------------------------------------------- */
+
+.tema-llantas-refacciones {
+  --fondo: #ffffff;
+  --texto: #151515;
+  --acento: #c8102e;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #ffffff;
+  --velo: #050a1c;
+  --sobre-velo: #ff5369;
+  --boton-texto: #000000;
+
+  --metal: linear-gradient(
+    135deg,
+    #0b3fd1,
+    #ffffff 30%,
+    #e3101c 55%,
+    #ffffff 75%,
+    #000000
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #ff3b55,
+    #c8102e 50%,
+    #6d0012
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffffff,
+    #cfdcff
+  );
+
+  --fondo-grad: linear-gradient(
+    160deg,
+    #ffffff,
+    #e6ebf7 60%,
+    #ffffff
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #04143f,
+    #0b3fd1 50%,
+    #04143f
+  );
+}
+
+/* ---------------------------------------------------------
+   8. LLANTAS GRUPO MAC
+   AZUL · BLANCO · NEGRO
+--------------------------------------------------------- */
+
+.tema-llantas-mac {
+  --fondo: #ffffff;
+  --texto: #101010;
+  --acento: #1d4f91;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #a9cbff;
+  --velo: #050505;
+  --sobre-velo: #7fb0ff;
+  --boton-texto: #000000;
+
+  --metal: linear-gradient(
+    135deg,
+    #000000,
+    #3b6db0 30%,
+    #ffffff 50%,
+    #1d4f91 72%,
+    #000000
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #4d86cf,
+    #1d4f91 50%,
+    #0a2342
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffffff,
+    #a9cbff
+  );
+
+  --fondo-grad: linear-gradient(
+    160deg,
+    #ffffff,
+    #e4ebf4 60%,
+    #ffffff
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #000000,
+    #173f75 50%,
+    #000000
+  );
+}
+
+/* ---------------------------------------------------------
+   9. CENTRO CAMIONERO
+   NEGRO · AMARILLO
+--------------------------------------------------------- */
+
+.tema-centro-camionero {
+  --fondo: #101010;
+  --texto: #ffffff;
+  --acento: #ffcc00;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #ffcc00;
+  --velo: #000000;
+  --sobre-velo: #ffcc00;
+  --boton-texto: #000000;
+
+  --metal: linear-gradient(
+    135deg,
+    #7a5b00,
+    #ffe259 30%,
+    #fffbe0 48%,
+    #ffb800 70%,
+    #5c4300
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #fff6a8,
+    #ffcc00 55%,
+    #b37f00
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffffff,
+    #ffdc54
+  );
+
+  --fondo-grad: linear-gradient(
+    145deg,
+    #242424,
+    #080808
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #151515,
+    #383000,
+    #080808
+  );
+}
+
+/* ---------------------------------------------------------
+   10. LLANTAS UV
+   AZUL · AMARILLO
+--------------------------------------------------------- */
+
+.tema-llantas-uv {
+  --fondo: #0b3d91;
+  --texto: #ffffff;
+  --acento: #ffd21f;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #ffd21f;
+  --velo: #06265e;
+  --sobre-velo: #ffd21f;
+  --boton-texto: #06265e;
+
+  --metal: linear-gradient(
+    135deg,
+    #a67c00,
+    #ffe566 30%,
+    #ffffff 50%,
+    #ffd21f 70%,
+    #8a6400
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #fff3a0,
+    #ffd21f 55%,
+    #e0a100
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffffff,
+    #d7e6ff
+  );
+
+  --fondo-grad: linear-gradient(
+    145deg,
+    #1456b7,
+    #06265e
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #092b64,
+    #154d9c,
+    #061d49
+  );
+}
+
+/* ---------------------------------------------------------
+   11. AUTORREFA HM
+   NEGRO · BLANCO · PLATA
+--------------------------------------------------------- */
+
+.tema-autorre-fa-hm {
+  --fondo: #f4f5f6;
+  --texto: #17191c;
+  --acento: #69737c;
+  --texto-alterno: #ffffff;
+  --acento-alterno: #e2e6ea;
+  --velo: #090b0e;
+  --sobre-velo: #d9dee3;
+  --boton-texto: #080a0c;
+
+  --metal: linear-gradient(
+    135deg,
+    #30353a,
+    #8e969e 20%,
+    #ffffff 38%,
+    #aeb6be 52%,
+    #f8f9fa 68%,
+    #626a72 85%,
+    #252a2f
+  );
+
+  --titulo: linear-gradient(
+    180deg,
+    #252a2f,
+    #737c85 45%,
+    #bfc5ca 75%,
+    #41474d
+  );
+
+  --titulo-alt: linear-gradient(
+    180deg,
+    #ffffff,
+    #dce1e5 50%,
+    #929ba3
+  );
+
+  --fondo-grad: linear-gradient(
+    145deg,
+    #ffffff,
+    #e6e9ec 45%,
+    #f8f9fa
+  );
+
+  --alterno-grad: linear-gradient(
+    135deg,
+    #080a0d,
+    #252b31 50%,
+    #080a0d
+  );
+}
+
+/* ---------------------------------------------------------
+   12. ESTRUCTURA DE EMPRESAS
+--------------------------------------------------------- */
+
+.tienda .navegacion {
+  background: var(--velo);
+  border-bottom: 4px solid;
+  border-image: var(--metal) 1;
+}
+
+.tienda .empresa-hero {
+  color: #ffffff;
+}
+
+.tienda .empresa-hero h1 {
+  overflow-wrap: anywhere;
+}
+
+.tienda .empresa-informacion {
+  background: var(--fondo-grad);
+  color: var(--texto);
+  padding: 65px 8%;
+}
+
+.tienda .empresa-informacion p {
+  color: var(--texto);
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.tienda .empresa-informacion h2 {
+  margin: 0 0 25px;
+  font-size: clamp(25px, 4vw, 42px);
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.tienda .empresa-informacion h2 span {
+  background: var(--titulo);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.2));
+}
+
+.tienda .seccion-quienes {
+  background: var(--alterno-grad);
+  color: var(--texto-alterno);
+  box-shadow:
+    inset 0 10px 25px rgba(0,0,0,.2),
+    inset 0 -10px 25px rgba(0,0,0,.2);
+}
+
+.tienda .seccion-quienes p {
+  color: var(--texto-alterno);
+}
+
+.tienda .seccion-quienes h2 span {
+  background: var(--titulo-alt);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* ---------------------------------------------------------
+   13. MARCOS DE FOTOS Y VIDEOS
+--------------------------------------------------------- */
+
+.tienda .foto-caja,
+.tienda .video-caja {
+  border: 0;
+  padding: 4px;
+  background: var(--metal);
+  border-radius: 12px;
+  box-shadow: 0 12px 25px rgba(0,0,0,.25);
+  transition:
+    transform var(--transicion),
+    box-shadow var(--transicion);
+}
+
+.tienda .foto-caja span,
+.tienda .video-caja span {
+  background: var(--fondo);
+  border-radius: 9px;
+}
+
+.tienda .foto-caja img,
+.tienda .video-caja video {
+  border-radius: 9px;
+}
+
+.tienda .foto-caja:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 32px rgba(0,0,0,.35);
+}
+
+/* ---------------------------------------------------------
+   14. BOTONES WHATSAPP
+--------------------------------------------------------- */
+
+.boton-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 10px;
+  color: var(--acento);
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform var(--transicion);
+}
+
+.boton-logo img {
+  max-width: 110px;
+  height: 45px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 5px rgba(0,0,0,.25));
+}
+
+.boton-logo small {
+  padding: 9px 20px;
+  border-radius: 30px;
+  background: #168a42;
+  color: #ffffff;
+  font-weight: 900;
+  box-shadow: 0 5px 13px rgba(0,0,0,.2);
+}
+
+.boton-logo:hover {
+  transform: translateY(-3px);
+}
+
+/* ---------------------------------------------------------
+   15. BOTONES PRINCIPALES
+--------------------------------------------------------- */
+
+.boton-principal {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 14px 24px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: var(--acento, #c6a45e);
+  color: var(--boton-texto, #080808);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition:
+    transform var(--transicion),
+    box-shadow var(--transicion);
+}
+
+.boton-principal:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+
+.tienda .empresa-hero .boton-principal {
+  background: var(--metal);
+  color: #080808;
+  border: 1px solid rgba(255,255,255,.7);
+}
+
+/* Autorrefa: botón cromado */
+
+.tema-autorre-fa-hm .boton-principal {
+  background: linear-gradient(
+    135deg,
+    #343a40,
+    #f0f2f4 35%,
+    #aab2ba 60%,
+    #ffffff 75%,
+    #424950
+  );
+  color: #090b0e;
+  border: 1px solid #ffffff;
+}
+
+/* ---------------------------------------------------------
+   16. NAVEGACIÓN PRINCIPAL
+--------------------------------------------------------- */
+
+.navegacion {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 100px;
+  padding: 16px 6%;
+  background: #080808;
+}
+
+.logo {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0;
+}
+
+.logo .logo-img {
+  display: block;
+  max-height: 90px;
+  max-width: 260px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.menu a {
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition:
+    color var(--transicion),
+    transform var(--transicion);
+}
+
+.menu a:hover {
+  color: #ffcc00;
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------------------------------
+   17. REDES SOCIALES
+--------------------------------------------------------- */
+
+.redes-sociales {
+  width: 100%;
+  margin: 22px auto;
+  text-align: center;
+}
+
+.redes-sociales > span {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--acento, #c6a45e);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.redes-botones {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.red-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 105px;
+  min-height: 40px;
+  padding: 11px 17px;
+  border-radius: 30px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+  transition:
+    transform var(--transicion),
+    box-shadow var(--transicion);
+}
+
+.red-social:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 20px rgba(0,0,0,.3);
+}
+
+.red-social span {
+  font-size: 15px;
+}
+
+.red-whatsapp {
+  background: #168a42;
+}
+
+.red-facebook {
+  background: #145dbb;
+}
+
+.red-instagram {
+  background: linear-gradient(
+    45deg,
+    #b85a00,
+    #c52b67,
+    #7730a8,
+    #354bb5
+  );
+}
+
+.red-tiktok {
+  background: #111111;
+  border: 1px solid #777777;
+}
+
+/* ---------------------------------------------------------
+   18. TARJETAS DE CONTACTO
+--------------------------------------------------------- */
+
+.tienda .contacto-tienda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 13px;
+  min-width: 0;
+  padding: 25px 18px;
+  border: 1px solid var(--acento);
+  border-radius: 14px;
+  background: var(--fondo);
+  color: var(--texto);
+  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+  transition:
+    transform var(--transicion),
+    box-shadow var(--transicion);
+}
+
+.tienda .contacto-tienda:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 30px rgba(0,0,0,.2);
+}
+
+.contacto-tienda .card-logo {
+  display: block;
+  width: 100%;
+  max-width: 170px;
+  height: 95px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.tienda .contacto-tienda h3 {
+  margin: 8px 0 0;
+  color: var(--texto);
+  font-size: 17px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.tienda .contacto-tienda p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--texto);
+  text-align: center;
+}
+
+.tienda .contacto-tienda .boton-principal {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.tienda .contacto-tienda .redes-sociales {
+  margin-top: 15px;
+}
+
+.tienda .contacto-tienda .redes-botones {
+  gap: 7px;
+}
+
+.tienda .contacto-tienda .red-social {
+  min-width: 0;
+  padding: 9px 12px;
+  font-size: 10px;
+}
+
+/* ---------------------------------------------------------
+   19. MAPA GOOGLE MAPS — GRUPO MAC
+--------------------------------------------------------- */
+
+.mapa-grupo {
+  width: 100%;
+  padding: 70px 6%;
+  background: var(--fondo-grad, #101010);
+  color: var(--texto, #ffffff);
+  text-align: center;
+}
+
+.mapa-encabezado {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 35px;
+}
+
+.mapa-encabezado > span {
+  display: block;
+  color: var(--acento, #ff8500);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.mapa-encabezado h2 {
+  margin: 0 0 15px;
+  font-size: clamp(25px, 4vw, 42px);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.mapa-encabezado h2 span {
+  background: var(--titulo, linear-gradient(180deg,#fff,#999));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.mapa-encabezado p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--texto, #ffffff);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.mapa-contenedor {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  height: clamp(360px, 48vw, 570px);
+  margin: 0 auto 25px;
+  overflow: hidden;
+  border: 3px solid transparent;
+  border-radius: 18px;
+  background: #e5e5e5;
+  box-shadow:
+    0 15px 45px rgba(0,0,0,.3),
+    0 0 0 1px rgba(255,255,255,.15);
+}
+
+.mapa-contenedor iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mapa-boton {
+  margin-top: 10px;
+  min-height: 48px;
+}
+
+.tienda .mapa-grupo {
+  background: var(--fondo-grad);
+  color: var(--texto);
+}
+
+.tienda .mapa-encabezado p {
+  color: var(--texto);
+}
+
+.tienda .mapa-encabezado > span {
+  color: var(--acento);
+}
+
+/* ---------------------------------------------------------
+   20. FOOTER
+--------------------------------------------------------- */
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 45px 7% 25px;
+  background: #080808;
+  color: #ffffff;
+  text-align: center;
+}
+
+footer p {
+  color: #dddddd;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 1.7;
+}
+
+footer > span {
+  display: block;
+  margin-top: 18px;
+  padding-top: 18px;
+  width: 100%;
+  max-width: 850px;
+  border-top: 1px solid rgba(255,255,255,.15);
+  color: #aaaaaa;
+  font-size: 10px;
+  letter-spacing: 1px;
+  line-height: 1.7;
+}
+
+.tienda .footer-tienda {
+  background: var(--velo);
+  color: #ffffff;
+  border-top: 4px solid;
+  border-image: var(--metal) 1;
+}
+
+.footer-tienda .footer-logo {
+  display: block;
+  max-width: 210px;
+  max-height: 90px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 5px;
+}
+
+.footer-tienda h3 {
+  margin: 0;
+  color: var(--sobre-velo);
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.footer-tienda p {
+  color: #dddddd;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 3px 0;
+}
+
+.footer-tienda .redes-sociales {
+  margin: 12px auto;
+}
+
+.footer-tienda .redes-sociales > span {
+  color: var(--sobre-velo);
+}
+
+.footer-tienda .footer-regresar {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 12px 20px;
+  border: 1px solid var(--sobre-velo);
+  border-radius: 30px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: var(--transicion);
+}
+
+.footer-tienda .footer-regresar:hover {
+  background: var(--sobre-velo);
+  color: #000000;
+  transform: translateY(-3px);
+}
+
+/* ---------------------------------------------------------
+   21. INICIO — VIDEOS
+--------------------------------------------------------- */
+
+.videos-inicio {
+  padding: 80px 8%;
+  background: #0b0b0b;
+}
+
+.videos-inicio .video-caja {
+  border: 1px solid #c6a45e;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------
+   22. AUTORREFA HM — DETALLES PLATEADOS
+--------------------------------------------------------- */
+
+.tema-autorre-fa-hm .navegacion {
+  background: linear-gradient(
+    120deg,
+    #050607,
+    #252a2f,
+    #080a0c
+  );
+  border-bottom: 4px solid #aeb6be;
+}
+
+.tema-autorre-fa-hm .menu a:hover {
+  color: #cbd2d8;
+}
+
+.tema-autorre-fa-hm .empresa-hero {
+  border-bottom: 1px solid #9da5ad;
+}
+
+.tema-autorre-fa-hm .empresa-informacion {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #e8ebee 50%,
+    #f7f8f9
+  );
+  color: #17191c;
+}
+
+.tema-autorre-fa-hm .empresa-informacion p {
+  color: #333a40;
+}
+
+.tema-autorre-fa-hm .seccion-quienes {
+  background: linear-gradient(
+    135deg,
+    #080a0c,
+    #292f35 50%,
+    #080a0c
+  );
+  color: #ffffff;
+}
+
+.tema-autorre-fa-hm .seccion-quienes p {
+  color: #e0e4e8;
+}
+
+.tema-autorre-fa-hm .foto-caja,
+.tema-autorre-fa-hm .video-caja {
+  background: var(--metal);
+}
+
+.tema-autorre-fa-hm .contacto-tienda {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #e5e8eb
+  );
+  border-color: #929ba3;
+}
+
+.tema-autorre-fa-hm .footer-tienda {
+  background: linear-gradient(
+    135deg,
+    #050607,
+    #252a2f 50%,
+    #080a0c
+  );
+  border-top-color: #aeb6be;
+}
+
+/* ---------------------------------------------------------
+   23. ACCESIBILIDAD — PANEL
+--------------------------------------------------------- */
+
+.accesibilidad {
+  position: fixed;
+  z-index: 9999;
+  right: 18px;
+  bottom: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.accesibilidad-toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: #174ea6;
+  color: #ffffff;
+  font-size: 27px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(0,0,0,.4);
+  transition: transform var(--transicion);
+}
+
+.accesibilidad-toggle:hover {
+  transform: scale(1.08);
+}
+
+.accesibilidad-panel {
+  position: absolute;
+  right: 0;
+  bottom: 70px;
+  width: min(340px, calc(100vw - 30px));
+  max-height: min(75vh, 650px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 20px;
+  border: 2px solid #aeb6be;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #151515;
+  box-shadow: 0 12px 35px rgba(0,0,0,.4);
+}
+
+.accesibilidad-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.accesibilidad-cabecera h3 {
+  margin: 0;
+  color: #101010;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.accesibilidad-cabecera button {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #202020;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.accesibilidad-panel > p {
+  margin: 12px 0 18px;
+  color: #444444;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.accesibilidad-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px solid #dddddd;
+}
+
+.accesibilidad-grupo strong {
+  color: #171717;
+  font-size: 13px;
+}
+
+.accesibilidad-grupo label {
+  color: #333333;
+  font-size: 12px;
+}
+
+.accesibilidad-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.accesibilidad-fila button,
+.accesibilidad-opcion {
+  min-height: 42px;
+  padding: 9px 13px;
+  border: 1px solid #333333;
+  border-radius: 7px;
+  background: #171717;
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.accesibilidad-fila span {
+  color: #171717;
+  font-weight: 900;
+}
+
+.accesibilidad-opcion {
+  width: 100%;
+  text-align: center;
+}
+
+.accesibilidad-panel select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px;
+  border: 1px solid #777777;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #111111;
+}
+
+.accesibilidad-reset {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #174ea6;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+/* ---------------------------------------------------------
+   24. ACCESIBILIDAD — CONTRASTE ALTO
+--------------------------------------------------------- */
+
+html.alto-contraste {
+  --fondo-general: #000000;
+  --texto-general: #ffffff;
+}
+
+html.alto-contraste body {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.alto-contraste .tienda,
+html.alto-contraste .empresa-informacion,
+html.alto-contraste .contacto-tienda,
+html.alto-contraste .mapa-grupo {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.alto-contraste .tienda p,
+html.alto-contraste .tienda h1,
+html.alto-contraste .tienda h2,
+html.alto-contraste .tienda h3,
+html.alto-contraste .tienda a {
+  color: #ffffff;
+}
+
+html.alto-contraste .empresa-informacion p,
+html.alto-contraste .mapa-encabezado p {
+  color: #ffffff !important;
+}
+
+html.alto-contraste .boton-principal,
+html.alto-contraste .red-social,
+html.alto-contraste .mapa-boton {
+  background: #ffeb00 !important;
+  color: #000000 !important;
+  border: 2px solid #ffffff !important;
+}
+
+html.alto-contraste .empresa-informacion,
+html.alto-contraste .seccion-quienes,
+html.alto-contraste .contacto-tienda {
+  border: 2px solid #ffffff;
+}
+
+html.alto-contraste .mapa-contenedor {
+  border: 3px solid #ffeb00;
+}
+
+html.alto-contraste .menu a:focus-visible,
+html.alto-contraste a:focus-visible {
+  outline: 3px solid #ffeb00;
+}
+
+/* ---------------------------------------------------------
+   25. ACCESIBILIDAD — PALETAS DE VISIÓN
+   No se aplican filtros a fotos, videos ni logos.
+--------------------------------------------------------- */
+
+/* Protanopia: azul y amarillo */
+
+html[data-vision="protanopia"] {
+  --color-accesible-1: #0057b8;
+  --color-accesible-2: #ffd400;
+  --color-accesible-texto: #111111;
+}
+
+/* Deuteranopia: azul y naranja */
+
+html[data-vision="deuteranopia"] {
+  --color-accesible-1: #0057b8;
+  --color-accesible-2: #f28c00;
+  --color-accesible-texto: #111111;
+}
+
+/* Tritanopia: rojo y gris oscuro */
+
+html[data-vision="tritanopia"] {
+  --color-accesible-1: #a60020;
+  --color-accesible-2: #252525;
+  --color-accesible-texto: #ffffff;
+}
+
+html[data-vision="protanopia"] .boton-principal,
+html[data-vision="deuteranopia"] .boton-principal,
+html[data-vision="tritanopia"] .boton-principal {
+  background: var(--color-accesible-1) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--color-accesible-2) !important;
+}
+
+html[data-vision="protanopia"] .menu a,
+html[data-vision="deuteranopia"] .menu a,
+html[data-vision="tritanopia"] .menu a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+html[data-vision="protanopia"] .red-social,
+html[data-vision="deuteranopia"] .red-social,
+html[data-vision="tritanopia"] .red-social {
+  border: 2px solid #ffffff;
+}
+
+/* ---------------------------------------------------------
+   26. ACCESIBILIDAD — MODO LECTURA
+--------------------------------------------------------- */
+
+html.modo-lectura {
+  scroll-behavior: auto;
+}
+
+html.modo-lectura body {
+  background: #f5f3ed !important;
+  color: #222222 !important;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html.modo-lectura main {
+  background: #f5f3ed !important;
+  color: #222222 !important;
+}
+
+html.modo-lectura .empresa-informacion,
+html.modo-lectura .nosotros,
+html.modo-lectura .empresas,
+html.modo-lectura .llamada,
+html.modo-lectura .mapa-grupo {
+  background: #f5f3ed !important;
+  color: #222222 !important;
+}
+
+html.modo-lectura p {
+  color: #222222 !important;
+  font-size: 1.08em;
+  line-height: 1.9 !important;
+}
+
+html.modo-lectura h1,
+html.modo-lectura h2,
+html.modo-lectura h3 {
+  color: #111111 !important;
+}
+
+html.modo-lectura .mapa-encabezado > span {
+  color: #333333 !important;
+}
+
+html.modo-lectura .foto-caja,
+html.modo-lectura .video-caja {
+  box-shadow: none;
+}
+
+html.modo-lectura .navegacion,
+html.modo-lectura footer {
+  background: #222222 !important;
+}
+
+html.modo-lectura .mapa-contenedor {
+  border: 2px solid #333333;
+}
+
+/* ---------------------------------------------------------
+   27. RESPONSIVE — TABLETS
+--------------------------------------------------------- */
+
+@media (max-width: 900px) {
+
+  .fotos-ofertas {
+    max-width: 700px;
+    gap: 16px;
+  }
+
+  .tienda .contacto-tienda {
+    padding: 20px 12px;
+  }
+
+  .empresa-informacion,
+  .tienda .empresa-informacion {
+    padding: 55px 5%;
+  }
+
+  .menu {
+    gap: 15px;
+  }
+
+  .mapa-grupo {
+    padding: 55px 5%;
+  }
+
+  .mapa-contenedor {
+    height: 450px;
+  }
+}
+
+/* ---------------------------------------------------------
+   28. RESPONSIVE — CELULARES
+--------------------------------------------------------- */
+
+@media (max-width: 600px) {
+
+  html {
+    scroll-padding-top: 10px;
+  }
+
+  .fotos-ofertas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .navegacion {
+    padding: 14px 4%;
+    gap: 12px;
+  }
+
+  .logo .logo-img {
+    max-height: 75px;
+    max-width: 220px;
+  }
+
+  .menu {
+    width: 100%;
+    gap: 10px 14px;
+  }
+
+  .menu a {
+    font-size: 10px;
+    padding: 5px 2px;
+  }
+
+  .redes-botones {
+    gap: 8px;
+  }
+
+  .red-social {
+    min-width: 95px;
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .tienda .contacto-tienda {
+    padding: 15px 9px;
+    gap: 10px;
+  }
+
+  .contacto-tienda .card-logo {
+    height: 75px;
+  }
+
+  .tienda .contacto-tienda h3 {
+    font-size: 14px;
+  }
+
+  .tienda .contacto-tienda p {
+    font-size: 11px;
+  }
+
+  .tienda .contacto-tienda .boton-principal {
+    padding: 11px 8px;
+    font-size: 10px;
+  }
+
+  .tienda .contacto-tienda .red-social {
+    min-width: 0;
+    padding: 8px 9px;
+    font-size: 9px;
+  }
+
+  .empresa-informacion,
+  .tienda .empresa-informacion {
+    padding: 45px 5%;
+  }
+
+  .empresa-informacion h2 {
+    font-size: 25px;
+  }
+
+  .videos-inicio {
+    padding: 55px 5%;
+  }
+
+  .videos .video-caja {
+    flex: 0 0 220px;
+  }
+
+  .footer-tienda {
+    padding: 35px 5% 20px;
+  }
+
+  .footer-tienda .footer-logo {
+    max-width: 170px;
+  }
+
+  .footer-tienda h3 {
+    font-size: 17px;
+  }
+
+  /* MAPA EN CELULAR */
+
+  .mapa-grupo {
+    padding: 40px 16px;
+  }
+
+  .mapa-encabezado {
+    margin-bottom: 24px;
+  }
+
+  .mapa-encabezado h2 {
+    font-size: 25px;
+    line-height: 1.3;
+  }
+
+  .mapa-encabezado p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .mapa-contenedor {
+    height: 380px;
+    border-radius: 12px;
+  }
+
+  .mapa-boton {
+    width: 100%;
+    min-height: 48px;
+    padding: 14px;
+    font-size: 11px;
+  }
+
+  /* ACCESIBILIDAD EN CELULAR */
+
+  .accesibilidad {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .accesibilidad-toggle {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+
+  .accesibilidad-panel {
+    bottom: 62px;
+    max-height: 70vh;
+  }
+}
+
+/* ---------------------------------------------------------
+   29. CELULARES PEQUEÑOS
+--------------------------------------------------------- */
+
+@media (max-width: 380px) {
+
+  .fotos-ofertas {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+  }
+
+  .red-social {
+    min-width: 90px;
+  }
+
+  .menu {
+    gap: 9px;
+  }
+
+  .menu a {
+    font-size: 9px;
+  }
+
+  .mapa-contenedor {
+    height: 340px;
+  }
+
+  .mapa-encabezado h2 {
+    font-size: 22px;
+  }
+
+  .accesibilidad-panel {
+    width: calc(100vw - 24px);
+  }
+}
+
+/* ---------------------------------------------------------
+   30. PANTALLAS GRANDES
+--------------------------------------------------------- */
+
+@media (min-width: 1400px) {
+
+  .mapa-grupo {
+    padding-left: max(6%, calc((100% - 1350px) / 2));
+    padding-right: max(6%, calc((100% - 1350px) / 2));
+  }
+
+  .fotos-ofertas {
+    max-width: 1200px;
+  }
+
+  .empresa-informacion {
+    padding-left: 10%;
+    padding-right: 10%;
+  }
+}
+
+/* ---------------------------------------------------------
+   31. MOVIMIENTO REDUCIDO
+--------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* ---------------------------------------------------------
+   32. IMPRESIÓN
+--------------------------------------------------------- */
+
+@media print {
+
+  .accesibilidad,
+  .navegacion,
+  .mapa-boton {
+    display: none !important;
+  }
+
+  body,
+  .tienda {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .empresa-informacion {
+    background: #ffffff !important;
+    color: #000000 !important;
+    break-inside: avoid;
+  }
+
+  .mapa-contenedor {
+    height: 400px;
+  }
+}
+
+/* =========================================================
+   FIN DEL DISEÑO FINAL — GRUPO MAC
+   ========================================================= */
+/* =====================================================
+   SELECTOR DE IDIOMA
+===================================================== */
+
+.idioma-boton {
+  border: 1px solid var(--acento, #f0a000);
+  background: transparent;
+  color: inherit;
+  padding: 9px 14px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.idioma-boton:hover {
+  background: var(--acento, #f0a000);
+  color: #111;
+  transform: translateY(-2px);
+}
+
+.idioma-boton:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
