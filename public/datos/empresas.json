@@ -1,0 +1,184 @@
+
+{
+  "grupo": {
+    "nombre": "GRUPO MAC",
+    "descripcion": "GRUPO AUTOMOTRIZ"
+  },
+  "secciones": [
+    {
+      "id": "rodatires",
+      "nombre": "RODA TIRES",
+      "carpeta": "rodatires",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "La seguridad empieza por tus llantas.",
+      "whatsapp": "5217831375344",
+"direccion": "Fausto Vega Santander número 43, al lado de la Repsol",
+"horario": "Lunes a viernes de 9 a 7 y Sábados de 9 a 4",
+"redes": {
+  "facebook": "https://www.facebook.com/p/Llantas-RodaTires-61576516426191/",
+  "instagram": "https://www.instagram.com/roda.tire.mac/",
+  "tiktok": "https://www.tiktok.com/@rodatires"
+},
+      "ofertas": [
+        { "titulo": "Cambio de llantas", "descripcion": "Desmontamos y montamos tus llantas para que sigas tu camino." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por la pieza que necesita tu vehículo." },
+        { "titulo": "Afinación mayor", "descripcion": "Dale a tu motor el mantenimiento que necesita." },
+        { "titulo": "Mecánica general", "descripcion": "Revisamos y reparamos las fallas de tu vehículo." },
+        { "titulo": "Llantas nuevas", "descripcion": "Te ayudamos a elegir la medida correcta." },
+        { "titulo": "Cotiza sin vueltas", "descripcion": "Dinos qué necesitas y te damos precio." }
+      ]
+    },
+    {
+      "id": "llantas-mac",
+      "nombre": "LLANTAS GRUPO MAC",
+      "carpeta": "llantas-mac",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "La confianza de Grupo Mac en cada rueda.",
+      "whatsapp": "5217832409365",
+      "direccion": "Av. Cuauhtémoc, Col del Valle, 92870 Túxpam de Rodríguez Cano, Ver.",
+      "horario": "lunes a viernes 9 a 7 y sabado de 9 a 4",
+      "redes": {
+  "facebook": "https://www.facebook.com/profile.php?id=61586449207693",
+ "instagram": "https://www.instagram.com/llantasgrupomac/",
+  "tiktok": "https://www.tiktok.com/@macllantas"
+      },
+      "ofertas": [
+        { "titulo": "Cambio de llantas", "descripcion": "Desmontamos y montamos tus llantas para que sigas tu camino." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por la pieza que necesita tu vehículo." },
+        { "titulo": "Afinación mayor", "descripcion": "Dale a tu motor el mantenimiento que necesita." },
+        { "titulo": "Mecánica general", "descripcion": "Revisamos y reparamos las fallas de tu vehículo." },
+        { "titulo": "Llantas nuevas", "descripcion": "Te ayudamos a elegir la medida correcta." },
+        { "titulo": "Cotiza sin vueltas", "descripcion": "Dinos qué necesitas y te damos precio." }
+      ]
+    },
+    {
+      "id": "multillantas",
+      "nombre": "MULTILLANTAS",
+      "carpeta": "multillantas",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "Todas las llantas que tu camino necesita.",
+      "whatsapp": "5217831088053",
+      "direccion": "Libramiento Adolfo López Mateos SN, Anahuac, 92830 Túxpam de Rodríguez Cano, Ver.",
+      "horario": "lunes a viernes 9 a 7 y sabado de 9 a 4",
+      "redes": {
+  "facebook": "https://www.facebook.com/profile.php?id=61595349195732",
+  "instagram": "https://www.instagram.com/multillantastuxpan/",
+  "tiktok": "https://www.tiktok.com/@multillantas_tuxpan"
+      },
+      "ofertas": [
+        { "titulo": "Cambio de llantas", "descripcion": "Desmontamos y montamos tus llantas para que sigas tu camino." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por la pieza que necesita tu vehículo." },
+        { "titulo": "Afinación mayor", "descripcion": "Dale a tu motor el mantenimiento que necesita." },
+        { "titulo": "Mecánica general", "descripcion": "Revisamos y reparamos las fallas de tu vehículo." },
+        { "titulo": "Llantas nuevas", "descripcion": "Te ayudamos a elegir la medida correcta." },
+        { "titulo": "Cotiza sin vueltas", "descripcion": "Dinos qué necesitas y te damos precio." }
+      ]
+    },
+    {
+      "id": "centro-camionero",
+      "nombre": "CENTRO CAMIONERO",
+      "carpeta": "centro-camionero",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "Tu camión no se detiene, nosotros tampoco.",
+      "whatsapp": "5217835794723",
+      "direccion": "AV, Av López Mateos 246, Azteca, 92820 Túxpam de Rodríguez Cano, Ver.",
+      "horario": "lunes a viernes 9 a 7 y sabado de 9 a 4",
+      "redes": {
+    "facebook": "https://www.facebook.com/p/Centro-Camionero-Tuxpan-61587135706185/?locale=es_LA",
+  "instagram": "https://www.instagram.com/cctuxpan/",
+  "tiktok": "https://www.tiktok.com/@cctuxpan"
+      },
+      "ofertas": [
+        { "titulo": "Cambio de llantas de camión", "descripcion": "Atendemos tu unidad para que vuelva a la ruta." },
+        { "titulo": "Llantas para camión", "descripcion": "Opciones para carga y trabajo pesado." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por las piezas para tu camión." },
+        { "titulo": "Afinación mayor", "descripcion": "Mantenimiento para el motor de tu unidad." },
+        { "titulo": "Mecánica general", "descripcion": "Revisión y reparación de fallas." },
+        { "titulo": "Atención a flotillas", "descripcion": "Pregunta por el servicio para varias unidades." }
+      ]
+    },
+    {
+      "id": "llantas-uv",
+      "nombre": "LLANTAS UV",
+      "carpeta": "llantas-uv",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "Rueda seguro, llega lejos.",
+      "whatsapp": "5217831122035",
+      "direccion":  "Carr. Tuxpan - Tampico km-7, Universitaria, 92895 Túxpam de Rodríguez Cano, Ver.",
+      "horario": "lunes a viernes 9 a 7 y sabado de 9 a 4",
+      "redes": {
+  "facebook": "https://www.facebook.com/people/Llantas-y-Servicios-Uv/61550583724403/",
+  "instagram": "https://www.instagram.com/llanterauvtuxpan/",
+  "tiktok": "https://www.tiktok.com/@llantasyserviciosuv"
+      },
+      "ofertas": [
+        { "titulo": "Cambio de llantas", "descripcion": "Desmontamos y montamos tus llantas para que sigas tu camino." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por la pieza que necesita tu vehículo." },
+        { "titulo": "Afinación mayor", "descripcion": "Dale a tu motor el mantenimiento que necesita." },
+        { "titulo": "Mecánica general", "descripcion": "Revisamos y reparamos las fallas de tu vehículo." },
+        { "titulo": "Llantas nuevas", "descripcion": "Te ayudamos a elegir la medida correcta." },
+        { "titulo": "Cotiza sin vueltas", "descripcion": "Dinos qué necesitas y te damos precio." }
+      ]
+    },
+    {
+      "id": "llantas-refacciones",
+      "nombre": "LLANTAS Y REFACCIONES",
+      "carpeta": "llantas-refacciones",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "Llantas y piezas en un solo lugar.",
+     "whatsapp": "5217831122035",
+      "direccion": "De Los Lirios 7, Rosa Maria, 92830 Túxpam de Rodríguez Cano, Ver.",
+      "horario": "lunes a viernes 9 a 7 y sabado de 9 a 4",
+      "redes": {
+  "facebook": "https://www.facebook.com/profile.php?id=61595788763258",
+  "instagram": "https://www.instagram.com/llantasyrefacciones.oficial/",
+  "tiktok": "https://www.tiktok.com/@llantasrefaccionestuxpan"
+      },
+      "ofertas": [
+        { "titulo": "Cambio de llantas", "descripcion": "Desmontamos y montamos tus llantas para que sigas tu camino." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por la pieza que necesita tu vehículo." },
+        { "titulo": "Afinación mayor", "descripcion": "Dale a tu motor el mantenimiento que necesita." },
+        { "titulo": "Mecánica general", "descripcion": "Revisamos y reparamos las fallas de tu vehículo." },
+        { "titulo": "Llantas nuevas", "descripcion": "Te ayudamos a elegir la medida correcta." },
+        { "titulo": "Cotiza sin vueltas", "descripcion": "Dinos qué necesitas y te damos precio." }
+      ]
+    },
+    {
+      "id": "autorre-fa-hm",
+      "nombre": "AUTORREFA HM",
+      "carpeta": "autorre-fa-hm",
+      "tipo": "empresa",
+      "activo": true,
+      "frase": "Aceites, pilas y refacciones para seguir en marcha.",
+      "whatsapp": "",
+      "direccion": "",
+      "horario": "",
+      "redes": {
+        "facebook": "",
+        "instagram": "",
+        "tiktok": ""
+      },
+      "ofertas": [
+        { "titulo": "Aceites", "descripcion": "El aceite adecuado para tu motor." },
+        { "titulo": "Pilas", "descripcion": "Batería para que tu vehículo arranque." },
+        { "titulo": "Refacciones", "descripcion": "Pregunta por la pieza que necesita tu vehículo." },
+        { "titulo": "Cambio de llantas", "descripcion": "Desmontamos y montamos tus llantas para que sigas tu camino." },
+        { "titulo": "Afinación mayor", "descripcion": "Dale a tu motor el mantenimiento que necesita." },
+        { "titulo": "Mecánica general", "descripcion": "Revisamos y reparamos las fallas de tu vehículo." }
+      ]
+    },
+    {
+      "id": "contacto",
+      "nombre": "CONTACTO",
+      "carpeta": "contacto",
+      "tipo": "seccion",
+      "activo": true
+    }
+  ]
+}
